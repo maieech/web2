@@ -20,9 +20,8 @@ const Students = (): React.ReactElement => {
    */
   const onDeleteHandler = (studentId: number): void => {
     if (confirm('Удалить студента?')) {
-      console.log('onDeleteHandler', studentId);
       debugger;
-
+      console.log('onDeleteHandler', studentId);
       deleteStudentMutate(studentId);
     }
   };
@@ -32,6 +31,7 @@ const Students = (): React.ReactElement => {
    * @param studentFormField Форма студента
    */
   const onAddHandler = (studentFormField: FormFields): void => {
+    debugger;
     console.log('Добавление студента', studentFormField);
     debugger;
 

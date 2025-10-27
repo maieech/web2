@@ -9,6 +9,8 @@ interface Props {
 const Student = ({ student, onDelete }: Props): React.ReactElement => {
   const onDeleteHandler = (): void => {
     onDelete(student.id);
+    debugger;
+    console.log()
   };
 
   const modifier = student.isDeleted ? '--isDeleted' : student.isNew ? '--isNew' : '';
